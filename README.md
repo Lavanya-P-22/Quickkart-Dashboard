@@ -4,7 +4,6 @@
 
 A portfolio analytics project built with **Power BI · Power Query · DAX · SQL**.
 
-> **Note:** QuickCart is a project name. All data is **synthetic** and does not describe any real company.
 
 ## ✨ At a Glance
 
