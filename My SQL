@@ -1,0 +1,42 @@
+-- QuickCart analysis queries (MySQL 8 / SQLite). Data is synthetic.
+
+-- 1. Order summary
+SELECT COUNT(*) AS total_orders,
+       SUM(status = 'Delivered') AS delivered,
+       SUM(status = 'Cancelled') AS cancelled,
+       ROUND(100.0 * SUM(status = 'Delivered') / NULLIF(COUNT(*),0), 1) AS success_pct
+FROM orders
+WHERE order_time >= '2026-07-01' AND order_time < '2026-10-01';
+
+-- 2. Delivered sales by city
+SELECT s.city, SUM(o.order_value) AS delivered_sales, ROUND(AVG(o.order_value),2) AS avg_order_value
+FROM orders o JOIN stores s ON s.store_id = o.store_id
+WHERE o.status = 'Delivered'
+  AND o.order_time >= '2026-07-01' AND o.order_time < '2026-10-01'
+GROUP BY s.city ORDER BY delivered_sales DESC;
+
+-- 3. Product sales by category
+SELECT p.category, SUM(i.quantity) AS units_sold, SUM(i.line_total) AS product_sales
+FROM order_items i JOIN orders o ON o.order_id = i.order_id
+JOIN products p ON p.product_id = i.product_id
+WHERE o.status = 'Delivered'
+  AND o.order_time >= '2026-07-01' AND o.order_time < '2026-10-01'
+GROUP BY p.category ORDER BY product_sales DESC;
+
+-- 4. Delivery performance
+SELECT COUNT(*) AS deliveries,
+       SUM(d.on_time = 'No') AS late_deliveries,
+       ROUND(100.0 * SUM(d.on_time = 'Yes') / NULLIF(COUNT(*),0), 1) AS on_time_pct
+FROM delivery d JOIN orders o ON o.order_id = d.order_id
+WHERE o.status = 'Delivered'
+  AND o.order_time >= '2026-07-01' AND o.order_time < '2026-10-01';
+
+-- 5. Low stock in the latest snapshot
+SELECT snapshot_date, store_id, product_id, stock_level, reorder_level,
+       reorder_level - stock_level AS units_short
+FROM inventory
+WHERE snapshot_date = (SELECT MAX(snapshot_date) FROM inventory
+                       WHERE snapshot_date >= '2026-07-01' AND snapshot_date < '2026-10-01')
+  AND stock_level <= reorder_level
+ORDER BY units_short DESC;
+
