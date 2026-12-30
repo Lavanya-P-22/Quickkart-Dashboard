@@ -1,9 +1,10 @@
-<img width="1292" height="711" alt="executive-overview png" src="https://github.com/user-attachments/assets/268bc9d5-c1b4-4a68-8abb-d3451e71cbed" /># 🛒 QuickCart: Quick Commerce Business Intelligence Analytics
+# 🛒 QuickCart: Quick Commerce Business Intelligence Analytics
 
 **Sales, Product, Delivery & Inventory Performance Analysis | July – September 2026**
 
 A portfolio analytics project built with **Power BI · Power Query · DAX · SQL**.
 
+> **Note:** QuickCart is a project name. All data is **synthetic** and does not describe any real company.
 
 ## ✨ At a Glance
 
@@ -24,6 +25,8 @@ A portfolio analytics project built with **Power BI · Power Query · DAX · SQL
 
 ## 🗂 Data Source & Scope
 
+**Source:** synthetic dataset generated with a Python script for this project.
+
 | Table | Rows |
 |---|---|
 | orders | 55,000 |
@@ -39,11 +42,12 @@ A portfolio analytics project built with **Power BI · Power Query · DAX · SQL
 
 | Tool | Application |
 |---|---|
+| Python | Generate the data and run quality checks |
 | Power Query | Load data and set data types |
 | Power BI | Data model, dashboard pages and slicers |
 | DAX | Sales, delivery and inventory measures |
 | SQL | Analysis queries |
-
+| AI assistant (Claude) | Generated the data and helped build the project files |
 
 ## 🔄 Workflow
 
@@ -58,7 +62,7 @@ A portfolio analytics project built with **Power BI · Power Query · DAX · SQL
 ## 📸 Dashboard Gallery
 
 ### 01 · Executive Overview
-![Executive Overview](Screenshots/executive-overview.png)
+![Executive Overview](images/executive-overview.png)
 
 ### 02 · Sales & Product Analysis
 ![Sales and Product Analysis](images/sales-and-products.png)
