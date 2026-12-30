@@ -60,7 +60,7 @@ A portfolio analytics project built with **Power BI · Power Query · DAX · SQL
 *These images are recreated from the project data. They are not Power BI screenshots.*
 
 ### 01 · Executive Overview
-![Executive Overview](images/executive-overview.png)
+![Executive Overview]("C:\Users\DELL\OneDrive\Pictures\Screenshots\Screenshot 2026-12-28 150640.png")
 
 ### 02 · Sales & Product Analysis
 ![Sales and Product Analysis](images/sales-and-products.png)
