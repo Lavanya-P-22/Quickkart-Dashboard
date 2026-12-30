@@ -1,0 +1,13 @@
+store_id,city,area,capacity_units
+S01,Bengaluru,Indiranagar,5000
+S02,Bengaluru,Koramangala,3000
+S03,Bengaluru,Whitefield,3000
+S04,Bengaluru,HSR Layout,5000
+S05,Chennai,Adyar,4000
+S06,Chennai,Velachery,3000
+S07,Chennai,Anna Nagar,3000
+S08,Hyderabad,Gachibowli,3000
+S09,Hyderabad,Madhapur,5000
+S10,Mumbai,Andheri,3000
+S11,Mumbai,Powai,5000
+S12,Mumbai,Bandra,5000

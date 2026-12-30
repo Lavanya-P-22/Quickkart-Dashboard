@@ -1,0 +1,19 @@
+product_id,product_name,category,unit_price
+P01,Milk 500ml,Dairy,30
+P02,Curd 400g,Dairy,40
+P03,Paneer 200g,Dairy,95
+P04,Tomato 500g,Fruits & Vegetables,28
+P05,Onion 1kg,Fruits & Vegetables,45
+P06,Banana 6pc,Fruits & Vegetables,40
+P07,Potato Chips,Snacks,20
+P08,Biscuits,Snacks,35
+P09,Namkeen,Snacks,60
+P10,Soft Drink 750ml,Beverages,40
+P11,Fruit Juice 1L,Beverages,120
+P12,Tea 250g,Beverages,140
+P13,Atta 5kg,Staples,260
+P14,Rice 5kg,Staples,380
+P15,Cooking Oil 1L,Staples,160
+P16,Soap,Personal Care,45
+P17,Shampoo 180ml,Personal Care,150
+P18,Toothpaste,Personal Care,95
