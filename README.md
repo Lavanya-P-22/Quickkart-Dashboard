@@ -1,4 +1,4 @@
-# 🛒 QuickCart: Quick Commerce Business Intelligence Analytics
+<img width="1292" height="711" alt="executive-overview png" src="https://github.com/user-attachments/assets/268bc9d5-c1b4-4a68-8abb-d3451e71cbed" /># 🛒 QuickCart: Quick Commerce Business Intelligence Analytics
 
 **Sales, Product, Delivery & Inventory Performance Analysis | July – September 2026**
 
@@ -58,7 +58,7 @@ A portfolio analytics project built with **Power BI · Power Query · DAX · SQL
 ## 📸 Dashboard Gallery
 
 ### 01 · Executive Overview
-(C:\Users\DELL\OneDrive\Pictures\Screenshots\Screenshot 2026-12-28 150640.png)
+![Executive Overview](Screenshots/executive-overview.png)
 
 ### 02 · Sales & Product Analysis
 ![Sales and Product Analysis](images/sales-and-products.png)
